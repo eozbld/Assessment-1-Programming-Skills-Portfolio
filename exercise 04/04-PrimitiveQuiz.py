@@ -25,7 +25,7 @@ for i in range(10):
         print("Your answer is correct.")
         score = score + 1
     else:
-        print("Your answer is incorrect. The capital of" + country + "is" + capital + ".")
+        print("Your answer is incorrect. The capital of " + country + " is " + capital + ".")
 
     question_number = question_number + 1 
 
